@@ -1,0 +1,77 @@
+
+
+local gui = Instance.new("ScreenGui")
+
+gui.Name = "TiosDevMenu"
+
+gui.ResetOnSpawn = false
+
+gui.Parent = player:WaitForChild("PlayerGui")
+
+-- MENÚ
+
+local menu = Instance.new("Frame")
+
+menu.Name = "Menu"
+
+menu.Parent = gui
+
+menu.Size = UDim2.fromOffset(300, 350)
+
+menu.Position = UDim2.new(0.5, -150, 0.5, -175)
+
+menu.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+
+menu.BorderSizePixel = 0
+
+local corner = Instance.new("UICorner")
+
+corner.Parent = menu
+
+corner.CornerRadius = UDim.new(0, 15)
+
+-- TÍTULO
+
+local title = Instance.new("TextLabel")
+
+title.Parent = menu
+
+title.Size = UDim2.new(1, 0, 0, 55)
+
+title.BackgroundTransparency = 1
+
+title.Text = "TIOS DEV"
+
+title.TextColor3 = Color3.fromRGB(150, 70, 255)
+
+title.TextSize = 25
+
+title.Font = Enum.Font.GothamBold
+
+-- BOTÓN EJEMPLO
+
+local button = Instance.new("TextButton")
+
+button.Parent = menu
+
+button.Position = UDim2.fromOffset(25, 80)
+
+button.Size = UDim2.new(1, -50, 0, 50)
+
+button.BackgroundColor3 = Color3.fromRGB(120, 40, 220)
+
+button.Text = "OPCIÓN"
+
+button.TextColor3 = Color3.fromRGB(255, 255, 255)
+
+button.TextSize = 18
+
+button.Font = Enum.Font.GothamBold
+
+local buttonCorner = Instance.new("UICorner")
+
+buttonCorner.Parent = button
+
+buttonCorner.CornerRadius = UDim.new(0, 10)
+
+print("TIOS DEV iniciado")
